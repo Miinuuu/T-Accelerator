@@ -1,0 +1,16 @@
+{
+  "format": "IEEE 1735-2014 V2",
+  "tool": "Vivado 2024.2",
+  "permissions": "simulation-only; probing, schematic visibility, modification, netlist export, configuration visibility, and bitstream generation disabled",
+  "compile_mode": "single-unit SystemVerilog (xvlog --sv -d SIMULATION -L xpm -L unisims_ver)",
+  "obfuscation": "concatenated single encrypted unit; comments removed; internal module names obfuscated",
+  "header_count": 5,
+  "module_count": 279,
+  "encrypted_file_count": 1,
+  "lut_files": [
+    "rtl_vp/lut/silu_config_rom.mem",
+    "rtl_vp/lut/silu_func_lut.mem",
+    "rtl_vp/lut/rsqrt_config_rom.mem",
+    "rtl_vp/lut/rsqrt_func_lut.mem"
+  ]
+}
