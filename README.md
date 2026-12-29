@@ -21,7 +21,7 @@ Measured Alveo U200 (300 MHz) replays at real time:
 
 The host writes static command bundles into dual command rings. An on-chip dual-stream command sequencer fetches both rings and preloads double-buffered engine descriptor banks concurrently, eliminating per-launch host MMIO overhead.
 
-- **Matrix & vector compute pipeline:** Tensor DMA → 1 MiB unified scratchpad → tensor stream feeder → systolic matrix engine (2,048 INT8 MACs/cycle, INT8 / 4-bit weights) → INT32 accumulator & FP32/bfloat16 scaling unit → dual bfloat16 vector / nonlinear units.
+- **Matrix & vector compute pipeline:** Tensor DMA → 1 MiB unified scratchpad → tensor stream feeder → parallel-tree matrix engine (2,048 INT8 MACs/cycle, INT8 / 4-bit weights) → INT32 accumulator & FP32/bfloat16 scaling unit → dual bfloat16 vector / nonlinear units.
 - **Shared memory & data-movement engines:** Memory copy DMA and tensor transpose unit share a 20 MiB on-chip URAM SRAM and DDR4 memory bank through a unified memory interconnect.
 - **Target:** AMD Alveo U200, 300 MHz (`134K` LUT · `151K` FF · `460` BRAM · `640` URAM · `1,130` DSP, accelerator only).
 
