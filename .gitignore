@@ -1,0 +1,36 @@
+# Build & EDA Artefacts
+*.log
+*.jou
+*.pb
+*.rpx
+*.rpv
+*.wdb
+*.vcd
+*.str
+.Xil/
+.ipcache/
+.run/
+build/
+sw/t_accel_runner
+sw/t_accel_fi
+
+# Binary & Checkpoints
+*.dcp
+*.xclbin
+*.xo
+*.bit
+*.bin
+!kits/selftest/*.bin
+!kits/selftest/expect/*.bin
+
+# Large GitHub Release assets & downloaded kits
+release_assets/
+kits/dflash_b16_1round/
+
+# Temporary & Swap files
+*.swp
+*.bak
+*~
+*.backup.*
+__pycache__/
+*.mov

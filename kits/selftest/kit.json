@@ -1,0 +1,38 @@
+{
+  "schema": "t_accelerator.ring_kit.v1",
+  "name": "selftest",
+  "streams": 1,
+  "ddr_bytes": 65536,
+  "poison": 165,
+  "ddr_image": {
+    "file": "ddr_image.bin",
+    "bytes": 57728,
+    "sha256": "777f9499133535daab768b584066024fc6d09105d3ad93a59241377fefe39dfb"
+  },
+  "preamble": [],
+  "segments": [
+    {
+      "s0_file": "seg0_s0.bin",
+      "s0_words": 145,
+      "s1_words": 0,
+      "s0_reloc_file": "seg0_s0.reloc",
+      "s0_reloc_count": 10
+    }
+  ],
+  "checks": [
+    {
+      "name": "k64_tile",
+      "offset": 32768,
+      "bytes": 1024,
+      "poison": true,
+      "file": "expect/op0_k64_tile.bin"
+    },
+    {
+      "name": "k128_tile_m48",
+      "offset": 61440,
+      "bytes": 1536,
+      "poison": true,
+      "file": "expect/op1_k128_tile_m48.bin"
+    }
+  ]
+}
